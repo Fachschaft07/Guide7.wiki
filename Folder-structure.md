@@ -1,5 +1,5 @@
 I guess you are here for details about the projects folder structure!
-This page is only about the contents of the lib folder in the projects root.
+This page is only about the contents of the **lib** folder in the projects root.
 
 ```
 ...
