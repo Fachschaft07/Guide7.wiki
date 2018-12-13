@@ -1,6 +1,8 @@
 I guess you are here for details about the projects folder structure!
 This page is only about the contents of the **lib** folder in the projects root.
 
+> Note that this structure may change in the future! If you notice discrepancies please open an issue!
+
 ```
 ...
 lib/                  // Contains all the source code of the app (written in Dart)
