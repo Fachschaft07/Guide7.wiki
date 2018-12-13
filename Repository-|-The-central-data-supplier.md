@@ -1,7 +1,7 @@
 # Repository
 
 A repository mostly is a thing you put things in and retrieve them later.
-To the app the **repository** is a singleton factory class instance where you can retrieve implementations for all kinds of repositories.
+To the app the **repository factory** is a singleton factory class instance where you can retrieve implementations for all kinds of repositories.
 
 For example if you want to get notice board entries you will have to get the notice board repository with a call to something like `RepositoryFactory.getNoticeBoardRepository()`. It simply will create or reuse an instance of the `NoticeBoardRepository` class (or something like that).
 With the NoticeBoardRepository class you now can retrieve notice board entries and stuff.
