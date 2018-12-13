@@ -1,11 +1,13 @@
 I guess you are here for details about the projects folder structure!
 This page is only about the contents of the lib folder in the projects root.
 
+```
 ...
-lib/ - Contains all the source code of the app (written in [Dart](https://www.dartlang.org/))
-    connect/ - Contains [repository](https://github.com/Fachschaft07/Guide7/wiki/Repository-%7C-The-central-data-supplier) stuff (connect to student services, etc.)
-    model/ - Contains plain old objects used all over the software (e. g. notice board entries, etc.)
-    ui/ - Contains all [Flutter](https://flutter.io/) UI specific things
-        view/ - Contains all views to which you can navigate (Notice board, Login, ...)
-        common/ - Contains commonly used Flutter widgets all over the software (*shared* **reusable** widgets)
+lib/                  // Contains all the source code of the app (written in [Dart](https://www.dartlang.org/))
+    connect/          // Contains [repository](https://github.com/Fachschaft07/Guide7/wiki/Repository-%7C-The-central-data-supplier) stuff (connect to student services, etc.)
+    model/            // Contains plain old objects used all over the software (e. g. notice board entries, etc.)
+    ui/               // Contains all [Flutter](https://flutter.io/) UI specific things
+        view/         // Contains all views to which you can navigate (Notice board, Login, ...)
+        common/       // Contains commonly used Flutter widgets all over the software (*shared* **reusable** widgets)
 ...
+```
