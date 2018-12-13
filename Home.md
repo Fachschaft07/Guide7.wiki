@@ -5,5 +5,5 @@ Most important things to the app will be documented here like.
 
 ## Architecture
 
-[Folder structure](https://github.com/Fachschaft07/Guide7/wiki/Folder-structure)
-[Repositories | The central data supplier](https://github.com/Fachschaft07/Guide7/wiki/Repository-%7C-The-central-data-supplier)
+- [Folder structure](https://github.com/Fachschaft07/Guide7/wiki/Folder-structure)
+- [Repositories | The central data supplier](https://github.com/Fachschaft07/Guide7/wiki/Repository-%7C-The-central-data-supplier)
