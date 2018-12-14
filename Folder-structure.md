@@ -11,6 +11,7 @@ lib/                  // Contains all the source code of the app (written in Dar
     ui/               // Contains all [Flutter](https://flutter.io/) UI specific things
         view/         // Contains all views to which you can navigate (Notice board, Login, ...)
         common/       // Contains commonly used Flutter widgets all over the software (*shared* **reusable** widgets)
+    util/             // Contains shared utilities like common functional interfaces (Dart typedefs), ...
 ...
 ```
 
