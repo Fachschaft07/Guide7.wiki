@@ -10,7 +10,7 @@ Sometimes we need to create new tables, update tables, ... In order to provide a
 For example you create a patch to create a new table called `EXAMPLE`, you will create a new Patch class called `PATCH{VERSION}` where {VERSION} will be the patch version.
 Then you implement the `getVersion` method which returns the version number, the `upgrade` method where you create the table like so:
 
-```
+``` dart
   @override
   Future<void> upgrade(Database db, int currentVersion) async {
     await db.transaction((transaction) async {
@@ -26,7 +26,7 @@ Then you implement the `getVersion` method which returns the version number, the
 
 and finally the `downgrade` method:
 
-```
+``` dart
   @override
   Future<void> downgrade(Database db, int currentVersion) async {
     await db.transaction((transaction) async {
