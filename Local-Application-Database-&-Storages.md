@@ -38,3 +38,5 @@ and finally the `downgrade` method:
 ```
 
 The patches will only be executed if the currentVersion is not higher (in case of upgrade) than the patch version or not lower (in case of downgrade) than the patch version.
+
+As last step update `AppDatabase._databaseVersion` to the new patch version, so that the database will be patched!
