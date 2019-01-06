@@ -9,3 +9,9 @@ Most important things to the app will be documented here like.
 - [Repositories | The central data supplier](https://github.com/Fachschaft07/Guide7/wiki/Repository-%7C-The-central-data-supplier)
 - [Local Application Database & Storages](https://github.com/Fachschaft07/Guide7/wiki/Local-Application-Database-&-Storages)
 - [I18n - Internationalization](https://github.com/Fachschaft07/Guide7/wiki/I18n---Internationalization)
+
+
+## Other
+
+- [Background Tasks](https://github.com/Fachschaft07/Guide7/wiki/Background-Tasks)
+- [Notifications](https://github.com/Fachschaft07/Guide7/wiki/Fire-Notifications)
