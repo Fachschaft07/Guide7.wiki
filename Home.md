@@ -11,6 +11,11 @@ Most important things to the app will be documented here like.
 - [I18n - Internationalization](https://github.com/Fachschaft07/Guide7/wiki/I18n---Internationalization)
 
 
+## Processes
+
+- [Continuous Deployment / Delivery](https://github.com/Fachschaft07/Guide7/wiki/Continuous-Deployment)
+
+
 ## Other
 
 - [Background Tasks](https://github.com/Fachschaft07/Guide7/wiki/Background-Tasks)
